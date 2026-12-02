@@ -1902,13 +1902,21 @@ items:
       - dark chocolate
     preferred_products:
       - rank: 1
+        title: "Cadbury Old Gold Dark Chocolate 70% Cocoa Chocolate Bar 165g"
+        item_id: "301174116"
+        sku_id: "527238742"
+        canonical_url: "https://www.lazada.sg/products/i301174116-s527238742.html"
+        pack_size: "165 g"
+        observed_price_sgd: 8.70
+        observed_price_date: "2026-12-02"
+      - rank: 2
         title: "Sainsbury's Taste The Difference Dominican Republic 72-Percent Dark Chocolate"
         item_id: "1902102159"
         sku_id: "10164941506"
         canonical_url: "https://www.lazada.sg/products/i1902102159-s10164941506.html"
         pack_size: "100 g"
         observed_price_sgd: 8.80
-        observed_price_date: "2026-11-19"
+        observed_price_date: "2026-12-02"
     notes: "Approved from 2026-10-16 catalog review."
 
   - id: quinoa
