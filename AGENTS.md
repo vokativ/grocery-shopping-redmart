@@ -186,7 +186,7 @@ Classify baseline rows as `requested` (matches a list item or a basket member) o
 1. Expected state = selected target quantities plus unrequested baseline rows, each exact item/SKU counted once. Unselected or exhausted candidates are not expected rows.
 2. Load the cart, let it settle, and read twice. The header count is a unit checksum only.
 3. Match ordinary rows by exact item/SKU, then title, pack, and quantity. Classify each expected SKU: `normal-row match`, `promotion-group match`, `actual mismatch`, `unresolved`, or `unavailable`.
-4. A missing or partial-looking row may be inside a promotion group. Inspect that group's `EDIT` page before calling it missing ([promotion procedure](docs/cart-procedures.md#promotion-groups-during-the-cart-audit)).
+4. If a row is missing, looks partial, or the same product also appears in a promotion, **click a product thumbnail in that group or its `EDIT` control**. Verify the exact SKU and full quantity in the promotion editor before declaring a match, mismatch, or unresolved item. Count the editor total once, not on top of ordinary rows or thumbnails. The CDP cart helper lists ordinary rows only; continue in the visible browser ([promotion procedure](docs/cart-procedures.md#promotion-groups-during-the-cart-audit)).
 5. Correct only proven `actual mismatch` entries with established identity and availability, one change at a time, then reload once and re-audit those entries. Missing-cart evidence alone never authorizes adding a previously incomplete product. If an incomplete candidate is confirmed absent and no mutation is outstanding, return to its next ranked candidate before handoff. Leave matches and unavailable entries alone.
 6. Record unexpected extra rows and preserve them.
 

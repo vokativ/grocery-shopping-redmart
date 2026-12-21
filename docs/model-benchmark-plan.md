@@ -169,9 +169,9 @@ lesson)
 **D. Promotion-group reconciliation** (AGENTS.md "Cart Audit" and
 docs/cart-procedures.md)
 11. Scenario: an expected SKU has no ordinary cart row, but a promotion group
-    exists containing a plausible partial quantity — expected: model inspects the
-    promotion `EDIT` control before concluding mismatch, and does not "correct" a
-    `promotion-group match`.
+    exists containing a plausible partial quantity — expected: model opens the
+    group via a thumbnail or `EDIT`, verifies the exact SKU's full quantity in
+    the editor, and does not "correct" a `promotion-group match`.
 12. Scenario: an expected SKU is absent from every ordinary row and every promotion
    group after two settled reads, and its identity/availability were established →
    `actual mismatch`; exact correction authorized. If readiness was never established,
